@@ -63,7 +63,7 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(428, 334);
+        MainWindow->resize(592, 407);
         MainWindow->setStyleSheet(QString::fromUtf8("#titleLabel {\n"
 "    background: white;\n"
 "    border: none;\n"
@@ -209,7 +209,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        stackedWidget->setCurrentIndex(1);
+        stackedWidget->setCurrentIndex(0);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -218,9 +218,10 @@ public:
     void retranslateUi(QMainWindow *MainWindow)
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "\345\256\242\346\210\267\347\253\257", nullptr));
-        titleLabel->setText(QCoreApplication::translate("MainWindow", "Welcome\347\232\204\350\201\212\345\244\251\345\256\244", nullptr));
+        titleLabel->setText(QCoreApplication::translate("MainWindow", "\351\231\210\346\237\217\347\200\232\347\232\204\350\201\212\345\244\251\345\256\244", nullptr));
         label_2->setText(QCoreApplication::translate("MainWindow", "Server\345\234\260\345\235\200\357\274\232", nullptr));
         label_3->setText(QCoreApplication::translate("MainWindow", "\346\230\265\347\247\260\357\274\232", nullptr));
+        addressEdit->setText(QCoreApplication::translate("MainWindow", "127.0.0.1", nullptr));
         btnLogin->setText(QCoreApplication::translate("MainWindow", "\347\231\273\345\275\225", nullptr));
         sayButton->setText(QCoreApplication::translate("MainWindow", "\345\217\221\351\200\201", nullptr));
         logoutButton->setText(QCoreApplication::translate("MainWindow", "\351\200\200\345\207\272", nullptr));

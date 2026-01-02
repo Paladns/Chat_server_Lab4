@@ -29,7 +29,7 @@ public:
     QVBoxLayout *verticalLayout_2;
     QGroupBox *groupBox;
     QVBoxLayout *verticalLayout;
-    QPlainTextEdit *plainTextEdit;
+    QPlainTextEdit *logEdit;
     QHBoxLayout *horizontalLayout;
     QSpacerItem *horizontalSpacer;
     QPushButton *btnStart;
@@ -47,10 +47,10 @@ public:
         groupBox->setObjectName("groupBox");
         verticalLayout = new QVBoxLayout(groupBox);
         verticalLayout->setObjectName("verticalLayout");
-        plainTextEdit = new QPlainTextEdit(groupBox);
-        plainTextEdit->setObjectName("plainTextEdit");
+        logEdit = new QPlainTextEdit(groupBox);
+        logEdit->setObjectName("logEdit");
 
-        verticalLayout->addWidget(plainTextEdit);
+        verticalLayout->addWidget(logEdit);
 
 
         verticalLayout_2->addWidget(groupBox);

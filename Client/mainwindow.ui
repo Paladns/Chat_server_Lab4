@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>428</width>
-    <height>334</height>
+    <width>592</width>
+    <height>407</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -41,14 +41,14 @@
     <item>
      <widget class="QLabel" name="titleLabel">
       <property name="text">
-       <string>Welcome的聊天室</string>
+       <string>陈柏瀚的聊天室</string>
       </property>
      </widget>
     </item>
     <item>
      <widget class="QStackedWidget" name="stackedWidget">
       <property name="currentIndex">
-       <number>1</number>
+       <number>0</number>
       </property>
       <widget class="QWidget" name="loginPage">
        <layout class="QGridLayout" name="gridLayout_3">
@@ -107,7 +107,11 @@
               </widget>
              </item>
              <item row="0" column="1">
-              <widget class="QLineEdit" name="addressEdit"/>
+              <widget class="QLineEdit" name="addressEdit">
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
+              </widget>
              </item>
             </layout>
            </item>
